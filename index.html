@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vila das Suculentas | Vitrine Botânica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="https://images.pexels.com/photos/4503269/pexels-photo-4503269.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop" alt="Foto de uma Suculenta - Vila das Suculentas" class="logo-perfil">
+            <div class="header-text">
+                <h1>Vila das Suculentas</h1>
+                <p>Traga a natureza para dentro da sua casa.</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="sobre">
+            <h2>Sobre a Vila</h2>
+            <p>Cultivamos cada muda com paciência e amor. Nossos terrários são montados à mão, garantindo uma peça única para sua decoração.</p>
+        </section>
+
+        <section id="vitrine">
+            <h2>Nossa Coleção</h2>
+            
+            <article class="produto" data-preco="35.00">
+                <div class="info">
+                    <h3>Mini Terrário Zen</h3>
+                    <p>R$ 35,00</p>
+                </div>
+                <div class="controles">
+                    <button class="btn-menos">-</button>
+                    <span class="qtd">0</span>
+                    <button class="btn-mais">+</button>
+                </div>
+            </article>
+
+            <article class="produto" data-preco="25.00">
+                <div class="info">
+                    <h3>Vaso de Cerâmica (P)</h3>
+                    <p>R$ 25,00</p>
+                </div>
+                <div class="controles">
+                    <button class="btn-menos">-</button>
+                    <span class="qtd">0</span>
+                    <button class="btn-mais">+</button>
+                </div>
+            </article>
+
+            <article class="produto" data-preco="55.00">
+                <div class="info">
+                    <h3>Arranjo Tropical (G)</h3>
+                    <p>R$ 55,00</p>
+                </div>
+                <div class="controles">
+                    <button class="btn-menos">-</button>
+                    <span class="qtd">0</span>
+                    <button class="btn-mais">+</button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <div id="checkout-container">
+        <p>Total do Pedido: <strong>R$ <span id="valor-total">0,00</span></strong></p>
+        <button id="btn-enviar">Finalizar pelo WhatsApp</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Vila das Suculentas - Cultivando conexões.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
